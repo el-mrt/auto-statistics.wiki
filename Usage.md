@@ -13,10 +13,10 @@
 ## Descriptive
 * Select feature: Select a feature for which you want to see the following plots
 * Histogram: Show the distribution of the selected feature
-	+ bin width: adjust the bin width of the plot
+	+ Bin width: adjust the bin width of the plot
 * Scatterplot: Show a scatterplot with respect to the target feature
 	+ Point size: Set the size of the points in the scatterplot
-	+ use jitter: This option shifts the points by a small random value. This makes clusters of points more visible
+	+ Use jitter: This option shifts the points by a small random value. This makes clusters of points more visible
 * Statistic summary: Overview of statistical characteristics the feature
 
 ## Data Insights
