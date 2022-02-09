@@ -1,5 +1,3 @@
-# Usage
-
 ## Upload Data
 * accepted file formats: .csv, .txt
 * file encoding: If you run the Shiny app on your local system there should be no complications Default should be sufficient. Note that special characters can cause complications with used packages. So please remove them first.
