@@ -45,42 +45,42 @@
 
 ## autoML
 * Start
-        + starts the automated pipeline
+	+ starts the automated pipeline
 * Save params
-        + saves configuration for later use
+	+ saves configuration for later use
 * Imputation of missings
-        + Automatic - will be handled by "robustify" pipeline (currently impute hist) 
-        + Omit - observations including missing values will be omited
+	+ Automatic - will be handled by "robustify" pipeline (currently impute hist) 
+	+ Omit - observations including missing values will be omited
 * Learners
-        + Automatic - KNN, SVM XGBoost and Random forest are selected
-        + else.. user defined learners are selected
+	+ Automatic - KNN, SVM XGBoost and Random forest are selected
+	+ else.. user defined learners are selected
 * Benchmark n best learners
-        + Of the best performing learners from the initial benchmark users can choose howmany shall be benchmarked again more thouroughly
+	+ Of the best performing learners from the initial benchmark users can choose howmany shall be benchmarked again more thouroughly
 * Use featureless learner
-        + Whether or not a featureless learner is applied to contrast improvment
+	+ Whether or not a featureless learner is applied to contrast improvment
 * Outer resampling - outer resampling (within the benchmark) strategy
-        + Auto - with viewer that 100 observations leave one out cross validation is choose, 100 to 499 repeated crossvalidation and 500+ cross validation
-        + Else.. user defined resampling strategy is selected
+	+ Auto - with viewer that 100 observations leave one out cross validation is choose, 100 to 499 repeated crossvalidation and 500+ cross validation
+	+ Else.. user defined resampling strategy is selected
 * Measure - performance measure / loss funciton
-        + Automatic - on a regression task rmse, on a classification task bacc
-        + Else.. user defined measure is selected
+	+ Automatic - on a regression task rmse, on a classification task bacc
+	+ Else.. user defined measure is selected
 * Feature selection
-        + Whether or not and if yes, which feature filter is selected
+	+ Whether or not and if yes, which feature filter is selected
 * Perform hyperparameter tuning
-        + Whether or not hyper parameter optimization is applied - if no: all subsequent options are not applicable
+	+ Whether or not hyper parameter optimization is applied - if no: all subsequent options are not applicable
 * Ensemble 
-        + Whether or not an ensemble is used, and if so which
+	+ Whether or not an ensemble is used, and if so which
 * Include autotuner
-        + Whether autotuning learners are selected in the benchmark
+	+ Whether autotuning learners are selected in the benchmark
 * Additional base learners
-        + Wherther untuned base learners are selected in the benchmark. Just like featureless they can contrast the improvement of the HPO
+	+ Wherther untuned base learners are selected in the benchmark. Just like featureless they can contrast the improvement of the HPO
 * Runtime
-        + Termination criteria run time in seconds per learner
+	+ Termination criteria run time in seconds per learner
 * Evals
-        + Termination criteria evaluations in evaluations per learner
+	+ Termination criteria evaluations in evaluations per learner
 * Method - Tuning method
-        + Automatic - random search is selected
-        + Else.. user defined tuner is selected
+	+ Automatic - random search is selected
+	+ Else.. user defined tuner is selected
 * Inner resampling - inner resampling strategy (HPO loop)
 
 ## Report
